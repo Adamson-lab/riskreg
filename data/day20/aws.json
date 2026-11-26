@@ -1,0 +1,26 @@
+{
+  "Findings": [
+    {
+      "Id": "sample-finding/222222222222/sample/iam-mfa",
+      "GeneratorId": "sample/iam-mfa",
+      "AwsAccountId": "222222222222",
+      "Title": "SYNTHETIC sample/iam-mfa",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "Resources": [
+        {
+          "Id": "arn:aws:iam::222222222222:user/sample-admin"
+        }
+      ],
+      "Compliance": {
+        "Status": "FAILED"
+      },
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "UpdatedAt": "2026-10-20T06:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Maps provider control identifiers to business risk scenarios.
+# Identifiers here match the SYNTHETIC sample data. Replace them with the ones in your exports.
+scenarios:
+  - id: public-data
+    title: Public exposure of stored data
+    category: Data protection
+    response: Block public access and verify with the source scanner
+    controls: {aws: [sample/s3-public], azure: [sample-storage-public], gcp: [PUBLIC_BUCKET_ACL]}
+  - id: weak-identity
+    title: Privileged account takeover
+    category: Identity
+    response: Enforce MFA on privileged identities
+    controls: {aws: [sample/iam-mfa], azure: [sample-mfa], gcp: [MFA_NOT_ENFORCED]}
+  - id: open-admin-port
+    title: Remote administration open to the internet
+    category: Network
+    response: Remove public ingress and use brokered access
+    controls: {aws: [sample/sg-ssh], azure: [sample-nsg-ssh], gcp: [OPEN_SSH_PORT]}

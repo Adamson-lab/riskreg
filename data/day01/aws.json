@@ -1,0 +1,48 @@
+{
+  "Findings": [
+    {
+      "Id": "sample-finding/111111111111/sample/s3-public",
+      "GeneratorId": "sample/s3-public",
+      "AwsAccountId": "111111111111",
+      "Title": "SYNTHETIC sample/s3-public",
+      "Severity": {
+        "Label": "CRITICAL"
+      },
+      "Resources": [
+        {
+          "Id": "arn:aws:s3:::sample-payments-exports"
+        }
+      ],
+      "Compliance": {
+        "Status": "FAILED"
+      },
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "UpdatedAt": "2026-10-01T06:00:00Z"
+    },
+    {
+      "Id": "sample-finding/222222222222/sample/iam-mfa",
+      "GeneratorId": "sample/iam-mfa",
+      "AwsAccountId": "222222222222",
+      "Title": "SYNTHETIC sample/iam-mfa",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "Resources": [
+        {
+          "Id": "arn:aws:iam::222222222222:user/sample-admin"
+        }
+      ],
+      "Compliance": {
+        "Status": "FAILED"
+      },
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "UpdatedAt": "2026-10-01T06:00:00Z"
+    }
+  ]
+}

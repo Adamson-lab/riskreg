@@ -1,0 +1,21 @@
+{
+  "value": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/rg-sample/providers/Microsoft.Storage/storageAccounts/samplepayments/providers/Microsoft.Security/assessments/sample-storage-public",
+      "name": "sample-storage-public",
+      "properties": {
+        "displayName": "SYNTHETIC sample-storage-public",
+        "status": {
+          "code": "Unhealthy"
+        },
+        "metadata": {
+          "severity": "High"
+        },
+        "resourceDetails": {
+          "source": "Azure",
+          "id": "/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/rg-sample/providers/Microsoft.Storage/storageAccounts/samplepayments"
+        }
+      }
+    }
+  ]
+}

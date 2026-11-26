@@ -1,0 +1,10 @@
+exceptions:
+  - scenario: open-admin-port
+    business_unit: platform
+    requested_by: platform-director
+    approved_by: ciso
+    starts: "2026-10-05"
+    expires: "2026-11-04"
+    reason: Vendor migration needs temporary access; source IPs reviewed daily
+    max_residual: 16
+    resources: ["//compute.googleapis.com/projects/sample-platform/global/firewalls/vendor-ssh"]

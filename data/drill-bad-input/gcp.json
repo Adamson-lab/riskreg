@@ -1,0 +1,18 @@
+{
+  "listFindingsResults": [
+    {
+      "finding": {
+        "name": "organizations/0/sources/0/findings/sample-platform-open_ssh_port",
+        "category": "OPEN_SSH_PORT",
+        "resourceName": "//compute.googleapis.com/projects/sample-platform/global/firewalls/vendor-ssh",
+        "severity": "SEVERE",
+        "state": "ACTIVE",
+        "mute": "UNMUTED",
+        "eventTime": "2026-10-21T06:00:00Z"
+      },
+      "resource": {
+        "projectDisplayName": "sample-platform"
+      }
+    }
+  ]
+}

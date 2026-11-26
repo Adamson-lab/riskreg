@@ -1,0 +1,12 @@
+# One entry per account, subscription or project. Unknown scopes fail closed
+# (criticality 5, internet exposed, owner UNASSIGNED).
+owners: {payments: payments-director, analytics: data-director, platform: platform-director}
+scopes:
+  "aws:111111111111": {business_unit: payments, criticality: 5, internet_exposed: true}
+  "azure:00000000-0000-0000-0000-000000000001": {business_unit: payments, criticality: 4, internet_exposed: true}
+  "gcp:sample-payments": {business_unit: payments, criticality: 4, internet_exposed: true}
+  "aws:222222222222":
+    business_unit: analytics
+    criticality: 3
+    internet_exposed: false
+  "gcp:sample-platform": {business_unit: platform, criticality: 4, internet_exposed: true}

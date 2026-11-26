@@ -1,0 +1,15 @@
+# EXAMPLE VALUES. Your risk committee owns these, not this tool.
+appetite: 9                 # residual above this is outside appetite
+severity_likelihood: {INFORMATIONAL: 1, LOW: 1, MEDIUM: 2, HIGH: 3, CRITICAL: 4}
+breadth_threshold: 3        # this many affected resources adds 1 to likelihood
+max_control_credit: 2
+ratings: [[Critical, 20], [High, 12], [Medium, 6], [Low, 1]]
+sla_days: {Critical: 7, High: 30, Medium: 90, Low: 180}
+stale_after_days: 14
+max_register_age_days: 1
+max_exception_days: {Critical: 14, High: 30, Medium: 90, Low: 180}
+approvers:
+  Critical: [ciso]
+  High: [ciso, head-of-risk]
+  Medium: [ciso, head-of-risk, security-lead]
+  Low: [ciso, head-of-risk, security-lead]

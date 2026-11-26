@@ -1,0 +1,10 @@
+exceptions:
+  - scenario: open-admin-port
+    business_unit: platform
+    requested_by: ciso
+    approved_by: ciso
+    starts: "2026-10-05"
+    expires: "2026-11-04"
+    reason: DRILL - this must be rejected
+    max_residual: 25
+    resources: ["//compute.googleapis.com/projects/sample-platform/global/firewalls/vendor-ssh"]

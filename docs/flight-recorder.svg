@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" font-family="Segoe UI,Arial,sans-serif" font-size="13">
+<rect width="1080" height="520" fill="#ffffff"/>
+<text x="20" y="30" font-size="19" font-weight="bold" fill="#111827">Risk flight recorder: evidence changes, the register reacts</text>
+<text x="250" y="66" font-weight="bold" fill="#111827">day01  2026-10-01</text>
+<text x="455" y="66" font-weight="bold" fill="#111827">day08  2026-10-08</text>
+<text x="660" y="66" font-weight="bold" fill="#111827">day20  2026-10-20</text>
+<text x="865" y="66" font-weight="bold" fill="#111827">day36  2026-11-05</text>
+<text x="20" y="112" font-weight="bold" fill="#111827">payments</text><text x="20" y="132" fill="#475569">RSK-35EC06AF</text><text x="20" y="152" fill="#475569">public-data</text>
+<rect x="250" y="82" width="185" height="118" rx="6" fill="#fde68a" stroke="#334155"/><text x="260" y="102" font-weight="bold" fill="#111827">OPEN</text>
+<text x="260" y="122" fill="#111827">residual 25 Critical</text>
+<text x="260" y="138" fill="#111827">due 2026-10-08</text>
+<text x="260" y="154" fill="#111827">aws: open</text>
+<text x="260" y="170" fill="#111827">azure: open</text>
+<text x="260" y="186" fill="#111827">gcp: open</text>
+<rect x="455" y="82" width="185" height="118" rx="6" fill="#fde68a" stroke="#334155"/><text x="465" y="102" font-weight="bold" fill="#111827">OPEN</text>
+<text x="465" y="122" fill="#111827">residual 25 Critical</text>
+<text x="465" y="138" fill="#111827">due 2026-10-08</text>
+<text x="465" y="154" fill="#111827">aws: suppressed</text>
+<text x="465" y="170" fill="#111827">azure: open</text>
+<text x="465" y="186" fill="#111827">gcp: resolved</text>
+<path d="M438 136 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<rect x="660" y="82" width="185" height="118" rx="6" fill="#fca5a5" stroke="#334155"/><text x="670" y="102" font-weight="bold" fill="#111827">OVERDUE</text>
+<text x="670" y="122" fill="#111827">residual 25 Critical</text>
+<text x="670" y="138" fill="#111827">due 2026-10-08</text>
+<text x="670" y="154" fill="#111827">aws: suppressed</text>
+<text x="670" y="170" fill="#111827">azure: open</text>
+<text x="670" y="186" fill="#111827">gcp: resolved</text>
+<path d="M643 136 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<rect x="865" y="82" width="185" height="118" rx="6" fill="#fca5a5" stroke="#334155"/><text x="875" y="102" font-weight="bold" fill="#111827">OVERDUE</text>
+<text x="875" y="122" fill="#111827">residual 25 Critical</text>
+<text x="875" y="138" fill="#111827">due 2026-10-08</text>
+<text x="875" y="154" fill="#111827">aws: suppressed</text>
+<text x="875" y="170" fill="#111827">azure: open</text>
+<text x="875" y="186" fill="#111827">gcp: resolved</text>
+<path d="M848 136 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<text x="20" y="242" font-weight="bold" fill="#111827">platform</text><text x="20" y="262" fill="#475569">RSK-437BDB3B</text><text x="20" y="282" fill="#475569">open-admin-port</text>
+<rect x="250" y="212" width="185" height="118" rx="6" fill="#fde68a" stroke="#334155"/><text x="260" y="232" font-weight="bold" fill="#111827">OPEN</text>
+<text x="260" y="252" fill="#111827">residual 16 High</text>
+<text x="260" y="268" fill="#111827">due 2026-10-31</text>
+<text x="260" y="284" fill="#111827">gcp: open</text>
+<rect x="455" y="212" width="185" height="118" rx="6" fill="#bfdbfe" stroke="#334155"/><text x="465" y="232" font-weight="bold" fill="#111827">ACCEPTED</text>
+<text x="465" y="252" fill="#111827">residual 16 High</text>
+<text x="465" y="268" fill="#111827">due 2026-10-31</text>
+<text x="465" y="284" fill="#111827">gcp: open</text>
+<path d="M438 266 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<rect x="660" y="212" width="185" height="118" rx="6" fill="#bfdbfe" stroke="#334155"/><text x="670" y="232" font-weight="bold" fill="#111827">ACCEPTED</text>
+<text x="670" y="252" fill="#111827">residual 16 High</text>
+<text x="670" y="268" fill="#111827">due 2026-10-31</text>
+<text x="670" y="284" fill="#111827">gcp: open</text>
+<path d="M643 266 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<rect x="865" y="212" width="185" height="118" rx="6" fill="#fca5a5" stroke="#334155"/><text x="875" y="232" font-weight="bold" fill="#111827">OVERDUE</text>
+<text x="875" y="252" fill="#111827">residual 16 High</text>
+<text x="875" y="268" fill="#111827">due 2026-10-31</text>
+<text x="875" y="284" fill="#111827">gcp: open</text>
+<path d="M848 266 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<text x="20" y="372" font-weight="bold" fill="#111827">analytics</text><text x="20" y="392" fill="#475569">RSK-E9218FDD</text><text x="20" y="412" fill="#475569">weak-identity</text>
+<rect x="250" y="342" width="185" height="118" rx="6" fill="#fde68a" stroke="#334155"/><text x="260" y="362" font-weight="bold" fill="#111827">OPEN</text>
+<text x="260" y="382" fill="#111827">residual 9 Medium</text>
+<text x="260" y="398" fill="#111827">due 2026-12-30</text>
+<text x="260" y="414" fill="#111827">aws: open</text>
+<rect x="455" y="342" width="185" height="118" rx="6" fill="#bbf7d0" stroke="#334155"/><text x="465" y="362" font-weight="bold" fill="#111827">CLOSED</text>
+<text x="465" y="382" fill="#111827">last score 9 Medium</text>
+<text x="465" y="398" fill="#111827">due 2026-12-30</text>
+<text x="465" y="414" fill="#111827">aws: resolved</text>
+<path d="M438 396 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<rect x="660" y="342" width="185" height="118" rx="6" fill="#fde68a" stroke="#334155"/><text x="670" y="362" font-weight="bold" fill="#111827">OPEN</text>
+<text x="670" y="382" fill="#111827">residual 9 Medium</text>
+<text x="670" y="398" fill="#111827">due 2027-01-18</text>
+<text x="670" y="414" fill="#111827">aws: open</text>
+<path d="M643 396 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<rect x="865" y="342" width="185" height="118" rx="6" fill="#fde68a" stroke="#334155"/><text x="875" y="362" font-weight="bold" fill="#111827">OPEN</text>
+<text x="875" y="382" fill="#111827">residual 9 Medium</text>
+<text x="875" y="398" fill="#111827">due 2027-01-18</text>
+<text x="875" y="414" fill="#111827">aws: open</text>
+<path d="M848 396 h12 m-5 -5 l5 5 l-5 5" stroke="#334155" fill="none"/>
+<text x="20" y="502" fill="#475569">Synthetic data. CLOSED needs positive evidence; a missing export (day20 Azure, day36 AWS and Azure) changes no finding.</text></svg>

@@ -1,0 +1,32 @@
+{
+  "listFindingsResults": [
+    {
+      "finding": {
+        "name": "organizations/0/sources/0/findings/sample-unknown-brand_new_detector",
+        "category": "BRAND_NEW_DETECTOR",
+        "resourceName": "//sample/thing",
+        "severity": "CRITICAL",
+        "state": "ACTIVE",
+        "mute": "UNMUTED",
+        "eventTime": "2026-10-21T06:00:00Z"
+      },
+      "resource": {
+        "projectDisplayName": "sample-unknown"
+      }
+    },
+    {
+      "finding": {
+        "name": "organizations/0/sources/0/findings/sample-unknown-public_bucket_acl",
+        "category": "PUBLIC_BUCKET_ACL",
+        "resourceName": "//storage.googleapis.com/mystery",
+        "severity": "HIGH",
+        "state": "ACTIVE",
+        "mute": "UNMUTED",
+        "eventTime": "2026-10-21T06:00:00Z"
+      },
+      "resource": {
+        "projectDisplayName": "sample-unknown"
+      }
+    }
+  ]
+}
