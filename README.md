@@ -1,4 +1,4 @@
-# 24. Cloud risk register automation
+#  Cloud risk register automation
 
 Scanners produce **findings**. Leadership manages **risks**. `riskreg` is the controlled path between them: it reads AWS, Azure and Google Cloud finding exports, groups them into business risks, scores them with visible arithmetic, enforces deadlines and exceptions, and keeps a tamper-evident history.
 
